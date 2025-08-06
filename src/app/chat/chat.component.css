@@ -1,0 +1,38 @@
+.chat-container {
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  .message {
+    margin: 10px 0;
+  }
+  .User {
+    text-align: right;
+    color: #007bff;
+  }
+  .Bot {
+    text-align: left;
+    color: #28a745;
+  }
+  .input-container {
+    display: flex;
+  }
+  input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin-right: 5px;
+  }
+  button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
